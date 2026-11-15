@@ -23,8 +23,6 @@ Je m’intéresse particulièrement au **développement web**, à la **programma
 ## 📫 Contact
 
 <p>📧 <strong>Email :</strong> <a href="mailto:chtouki.a37@gmail.com">chtouki.a37@gmail.com</a></p>
-<p>📱 <strong>Téléphone :</strong> 0652868550</p>
-<p>📱 <strong>Portfolio :</strong> <a href="https://chtouki.vercel.app/">chtouki.vercel.app</a></p>
 <p>
   <a href="https://www.linkedin.com/in/abdessalam-chtouki-31943a280/">
     <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/LinkedIn_Logo.svg" width="60"/>
